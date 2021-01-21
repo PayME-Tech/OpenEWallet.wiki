@@ -16,24 +16,6 @@ PayME Transaction (viết tắt transaction) là một mã giao dịch Ví PayME
 
 Partner Transaction (viết tắt partnerTransaction) là mã giao dịch đối tác gửi qua PayME để tiến hành thanh toán, mã giao dịch này cần là duy nhất trên mỗi merchantId và cũng là đối ứng 1 – 1 với transaction
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 **II. Các tính năng chính**
 
 **1. Thanh toán và IPN về cho đối tác**
