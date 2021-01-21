@@ -1,0 +1,1 @@
+![](https://github.com/PayME-Tech/OpenEWallet/blob/main/footer.png?raw=true)
