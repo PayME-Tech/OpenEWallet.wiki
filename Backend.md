@@ -47,7 +47,7 @@ Partner Transaction (viết tắt partnerTransaction) là mã giao dịch đối
     "orderId": "123456", // ID của đơn hàng
     "storeId": 4,
     "amount": 20000, // Số tiền thanh toán
-    "state": "SUCCEEDED", // enum ['PENDING', 'SUCCEEDED', 'FAILED'] Trạng thái của giao dịch
+    "state": "SUCCEEDED", // enum ['SUCCEEDED', 'FAILED'] Trạng thái của giao dịch
   },
   "checksum": "fb8a77fc6fb41cd3caff8feb9236fdce"
 }
@@ -71,7 +71,7 @@ Partner Transaction (viết tắt partnerTransaction) là mã giao dịch đối
 | orderId     | String   | YES          | OrderID khởi tạo giao dịch                                   | có trong lúc tạo QR                                     |
 | storeId     | Int      | YES          | StoreID tạo đơn hàng                                         | Có trong lúc tạo QR                                     |
 | amount      | Int      | YES          | Số tiền thực thu của giao dịch                               | Có thể cao hơn số input trong TH thu thêm phí giao dịch |
-| state       | String   | YES          | Trạng thái của giao dịch                                     | enum ['PENDING', 'SUCCEEDED', 'FAILED']                 |
+| state       | String   | YES          | Trạng thái của giao dịch                                     | enum ['SUCCEEDED', 'FAILED']                 |
 
 **Cách kiểm tra tính toàn vẹn của dữ liệu:**
  Chuỗi checksum được tạo ra bằng cách thực hiện **băm MD5** dữ liệu (xem ví dụ phía dưới) cùng với secretKey được config từ đối tác.
