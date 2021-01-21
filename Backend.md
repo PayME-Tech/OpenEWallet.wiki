@@ -1,8 +1,6 @@
-# PAYME OPEN EWALLET SDK
+# PayME OpenEWallet SDK – Server Document
 
-**PayME OpenEWallet SDK – Server Document**
-
-**I. Giới thiệu**
+## **I. Giới thiệu**
 
 PayME OpenEWallet SDK là một nền tảng cung cấp Ví và các chức năng liên quan cho các đối tác của PayME tích hợp vào ứng dụng của đối tác.
 
@@ -16,14 +14,12 @@ PayME Transaction (viết tắt transaction) là một mã giao dịch Ví PayME
 
 Partner Transaction (viết tắt partnerTransaction) là mã giao dịch đối tác gửi qua PayME để tiến hành thanh toán, mã giao dịch này cần là duy nhất trên mỗi merchantId và cũng là đối ứng 1 – 1 với transaction
 
-**II. Các tính năng chính**
+## **II. Các tính năng chính**
 
 **1. Thanh toán và IPN về cho đối tác**
 
 **• Mô tả luồng xử lý**
-
-
-
+![](https://github.com/PayME-Tech/Guide/blob/main/FlowServer.png?raw=true)
 - Step 1 : Đối tác tiến hành giao dịch thông qua cổng thanh toán PayME, hoặc tạo QR thanh toán theo cấu trúc payME cung cấp
 - Step 2 : Người dùng mở app đối tác đã tích hợp PayME SDK để quét QR của Cổng thanh toán PayME hoặc tự tạo ở bước 1
 - Step 3: Người dùng chọn phương thức thanh toán do SDK cung cấp và tiến hành thanh toán
