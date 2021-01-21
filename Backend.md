@@ -59,7 +59,7 @@ Partner Transaction (viết tắt partnerTransaction) là mã giao dịch đối
 | -------- | ----------- | ------------ | --------------------------------------------- | -------------------------------------- |
 | type     | String      | YES          | Loại giao dịch                                | ‘PAYMENT' đối với giao dịch thanh toán |
 | data     | Json Object | YES          | Dữ liệu về thông tin thanh toán               | Xem cấu trúc ở bên dưới                |
-| checksum | String      | YES          | Chuỗi HMAC bảo toàn tính toàn vẹn của dữ liệu | Cách kiểm tra chuỗi HMAC ở bên dưới    |
+| checksum | String      | YES          | Chuỗi MD5 bảo toàn tính toàn vẹn của dữ liệu | Cách kiểm tra chuỗi MD5 ở bên dưới    |
 
 **Cấu trúc trường** **data** **(dữ liệu về thông tin thanh toán):**
 
@@ -81,7 +81,7 @@ Partner Transaction (viết tắt partnerTransaction) là mã giao dịch đối
 ```javascript
 checksum = MD5("{\"type\":\"PAYMENT\",\"data\":{\"accountId\":5046656722,\"appId\":1,\"transaction\":\"9161204797\",\"orderId\":1,\"storeId\":1,\"amount\":10000,\"state\":\"SUCCEEDED\"}}" + secretKey)
 ```
-
+Tham khảo đối chiếu thêm tại : https://www.md5hashgenerator.com/
 **• Phản hồi từ phía đối tác**
 
 Đối tác thực hiện phản hồi lại **HTTP request** trên với mã **HTTP 200** và dữ liệu theo định dạng JSON theo cấu trúc sau:
