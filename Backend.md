@@ -42,7 +42,7 @@ Partner Transaction (viết tắt partnerTransaction) là mã giao dịch đối
   "type": "PAYMENT",
   "data": {
     "accountId": 5046656722,
-    "appId": 1,
+    "appId": 4,
     "transaction": "9161204797",
     "orderId": "123456", // ID của đơn hàng
     "storeId": 4,
