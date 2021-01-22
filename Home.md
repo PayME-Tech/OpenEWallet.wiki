@@ -12,7 +12,7 @@ Thông tin môi trường sandbox:
 1. Tạo điểm giao dịch https://sbx-merchant.payme.vn/account/store
 1. Lấy thông tin kết nối https://sbx-merchant.payme.vn/connection/sdk
 
-### Tích hợp kỹ thuật
+### 1.Tích hợp kỹ thuật
 Tài liệu tích hợp OpenEWallet SDK ví PayME
 - Tài liệu tích hợp dành cho server xem [tại đây](https://github.com/PayME-Tech/OpenEWallet/wiki/Backend)
 - Tài liệu tích hợp iOS SDK xem [tại đây](https://github.com/PayME-Tech/PayME-SDK-IOS/blob/master/README.md)
@@ -20,5 +20,5 @@ Tài liệu tích hợp OpenEWallet SDK ví PayME
 - Tài liệu tích hợp [React Native SDK](https://www.npmjs.com/package/react-native-payme-sdk)
 - Tài liệu tích hợp [Java script](https://github.com/PayME-Tech/PayME-SDK-JS-Example)
 
-### Kiểm thử & nghiệm thu
+### 1.Kiểm thử & nghiệm thu
 TBD
