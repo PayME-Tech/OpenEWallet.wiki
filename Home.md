@@ -7,6 +7,8 @@ Quy trình tích hợp :
 Thông tin môi trường sandbox:
 
 Để test tích hợp các đối tác vui lòng liên hệ PayME để được cung cấp tài khoản merchant để có thể lấy các thông tin tích hợp.
+Luồng tích hợp :
+- ![Activity Flow](https://github.com/PayME-Tech/OpenEWallet/blob/main/FlowServer.png)
 
 ### Tích hợp kỹ thuật
 Tài liệu tích hợp OpenEWallet SDK ví PayME
