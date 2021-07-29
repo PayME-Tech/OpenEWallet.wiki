@@ -31,5 +31,5 @@ Tài liệu tích hợp OpenEWallet SDK ví PayME
 - Project demo tính năng Web : https://github.com/PayME-Tech/PayME-SDK-JS-Example
 - Project demo tính năng Expo : https://github.com/PayME-Tech/PayME-SDK-Expo-Example
 
-
+Bạn có thể xem bản demo trên web tại đây: https://staging-sdk-demo.payme.net.vn/
 ***
