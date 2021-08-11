@@ -33,7 +33,7 @@ Partner Transaction (viết tắt partnerTransaction) là mã giao dịch đối
  **POST**
 
 **URL:**
- **IPN URL** đã config trước của đối tác ở mục Thông tin kết nối
+ **IPN URL** đã config trước của đối tác ở mục Thông tin kết nối trên trang quản lý merchant.
 
 **IPN Payload: (Ví dụ)**
 
