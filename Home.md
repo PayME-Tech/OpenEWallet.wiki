@@ -14,8 +14,7 @@ Thông tin môi trường sandbox:
 
 
 ## Ví dụ app demo tích hợp SDK :
-![Demo Flow](https://github.com/PayME-Tech/OpenEWallet/blob/main/Demo%20Intergrating%20Flow.png)
-
+![](https://user-images.githubusercontent.com/77372872/131334513-56d035ee-4cfc-405a-aeb7-5dfb68ef992a.jpg)
 ### Tích hợp kỹ thuật
 Tài liệu tích hợp OpenEWallet SDK ví PayME
 - Tài liệu tích hợp dành cho server xem [tại đây](https://github.com/PayME-Tech/OpenEWallet/wiki/Backend)
