@@ -17,7 +17,7 @@ Thông tin môi trường sandbox:
 ![](https://user-images.githubusercontent.com/77372872/131334513-56d035ee-4cfc-405a-aeb7-5dfb68ef992a.jpg)
 ### Tích hợp kỹ thuật
 Tài liệu tích hợp OpenEWallet SDK ví PayME
-- Tài liệu tích hợp dành cho server xem [tại đây](https://github.com/PayME-Tech/OpenEWallet/wiki/Backend)
+- Tài liệu tích hợp dành cho server xem [tại đây](https://docs.payme.vn/integrated/70#ipn-giao-dich-thanh-toan)
 - Tài liệu tích hợp iOS SDK xem [tại đây](https://github.com/PayME-Tech/PayME-SDK-IOS/blob/master/README.md)
 - Tài liệu tích hợp Android SDK xem [tại đây](https://github.com/PayME-Tech/PayME-SDK-Android-Example/blob/main/README.md)
 - Tài liệu tích hợp [React Native SDK](https://www.npmjs.com/package/react-native-payme-sdk)
