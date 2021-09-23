@@ -29,59 +29,10 @@ Partner Transaction (viết tắt partnerTransaction) là mã giao dịch đối
 
 **• Chi tiết**
 
-**METHOD:**
- **POST**
+Chi tiết cách nhận dữ liệu IPN xem tại đây 
 
-**URL:**
- **IPN URL** đã config trước của đối tác ở mục Thông tin kết nối trên trang quản lý merchant.
+https://docs.payme.vn/integrated/70#ipn-giao-dich-thanh-toan
 
-**IPN Payload: (Ví dụ)**
-
-```json
-{
-  "type": "PAYMENT",
-  "data": {
-    "accountId": 5046656722,
-    "appId": 4,
-    "transaction": "9161204797",
-    "orderId": "123456", // ID của đơn hàng
-    "storeId": 4,
-    "amount": 20000, // Số tiền thanh toán
-    "state": "SUCCEEDED", // enum ['SUCCEEDED', 'FAILED'] Trạng thái của giao dịch
-  },
-  "checksum": "fb8a77fc6fb41cd3caff8feb9236fdce"
-}
-```
-
-**Trong đó:**
-
-| **Key**  | **Type**    | **Required** | **Mô Tả**                                     | **Ghi chú**                            |
-| -------- | ----------- | ------------ | --------------------------------------------- | -------------------------------------- |
-| type     | String      | YES          | Loại giao dịch                                | ‘PAYMENT' đối với giao dịch thanh toán |
-| data     | Json Object | YES          | Dữ liệu về thông tin thanh toán               | Xem cấu trúc ở bên dưới                |
-| checksum | String      | YES          | Chuỗi MD5 bảo toàn tính toàn vẹn của dữ liệu | Cách kiểm tra chuỗi MD5 ở bên dưới    |
-
-**Cấu trúc trường** **data** **(dữ liệu về thông tin thanh toán):**
-
-| **Key**     | **Type** | **Required** | **Mô Tả**                                                    | **Ghi chú**                                             |
-| ----------- | -------- | ------------ | ------------------------------------------------------------ | ------------------------------------------------------- |
-| accountId   | BigInt   | YES          | ID của account PayME                                         |                                                         |
-| appId       | BigInt   | YES          | ID application của đối tác trong hệ thống PayME              |                                                         |
-| transaction | String   | YES          | Mã định danh giao dịch (duy nhất với mỗi loại giao dịch) được sinh ra từ hệ thống của PayME |                                                         |
-| orderId     | String   | YES          | OrderID khởi tạo giao dịch                                   | có trong lúc tạo QR                                     |
-| storeId     | Int      | YES          | StoreID tạo đơn hàng                                         | Có trong lúc tạo QR                                     |
-| amount      | Int      | YES          | Số tiền thực thu của giao dịch                               | Có thể cao hơn số input trong TH thu thêm phí giao dịch |
-| state       | String   | YES          | Trạng thái của giao dịch                                     | enum ['SUCCEEDED', 'FAILED']                 |
-
-**Cách kiểm tra tính toàn vẹn của dữ liệu:**
- Chuỗi checksum được tạo ra bằng cách thực hiện **băm MD5** dữ liệu (xem ví dụ phía dưới) cùng với secretKey được config từ đối tác.
-
-*Ví dụ:*
-
-```javascript
-checksum = MD5("{\"type\":\"PAYMENT\",\"data\":{\"accountId\":5046656722,\"appId\":1,\"transaction\":\"9161204797\",\"orderId\":1,\"storeId\":1,\"amount\":10000,\"state\":\"SUCCEEDED\"}}" + secretKey)
-```
-Tham khảo đối chiếu thêm tại : https://www.md5hashgenerator.com/
 **• Phản hồi từ phía đối tác**
 
 Đối tác thực hiện phản hồi lại **HTTP request** trên với mã **HTTP 200** và dữ liệu theo định dạng JSON theo cấu trúc sau:
