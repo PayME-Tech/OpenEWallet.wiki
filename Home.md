@@ -22,7 +22,7 @@ Tài liệu tích hợp OpenEWallet SDK ví PayME
 - Tài liệu tích hợp Android SDK xem [tại đây](https://github.com/PayME-Tech/PayME-SDK-Android-Example/blob/main/README.md)
 - Tài liệu tích hợp [React Native SDK](https://www.npmjs.com/package/react-native-payme-sdk)
 - Tài liệu tích hợp [ReactJS](https://github.com/PayME-Tech/PayME-SDK-JS-Example)
-- Tài liệu tích hợp [Javascript][https://github.com/PayME-Tech/PayME-SDK-JS]
+- Tài liệu tích hợp [Javascript](https://github.com/PayME-Tech/PayME-SDK-JS)
 
 ### Ví dụ:
 - Project mẫu : https://github.com/PayME-Tech/OpenWallet-Demo.
